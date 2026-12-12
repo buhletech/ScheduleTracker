@@ -13,6 +13,7 @@ Screenshots
 
 <img width="1896" height="946" alt="Screenshot 2026-12-12 230026" src="https://github.com/user-attachments/assets/efd3e4f1-e19a-468d-ae3e-6bfb1f76f98d" />
 
+<img width="1894" height="946" alt="Screenshot 2026-12-12 230116" src="https://github.com/user-attachments/assets/2c8b7fa0-82f8-4b76-b0cd-d0a624512b3c" />
 
 ## Features
 Add, edit and delete projects
