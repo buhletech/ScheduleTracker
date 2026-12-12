@@ -11,6 +11,8 @@ The backend runs on Render's free tier, so the first load after inactivity can t
 Screenshots
 <img width="1899" height="949" alt="Screenshot 2026-12-12 225937" src="https://github.com/user-attachments/assets/794ed032-f216-4c96-9b6d-d9b75c56c578" />
 
+<img width="1896" height="946" alt="Screenshot 2026-12-12 230026" src="https://github.com/user-attachments/assets/efd3e4f1-e19a-468d-ae3e-6bfb1f76f98d" />
+
 
 ## Features
 Add, edit and delete projects
