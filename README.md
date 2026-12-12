@@ -4,26 +4,26 @@ A Todoist-inspired project manager. Create, edit, nest and delete projects with 
 
 **Status:** In Progress
 
-Live demo: Temporarily unavailable
+**Live demo:** Temporarily unavailable
 
 The backend runs on Render's free tier, so the first load after inactivity can take 30-60 seconds while it wakes up.
 
 Screenshots
 
 
-Features
+## Features
 Add, edit and delete projects
 20 colour options and 3 layout choices
 Nested projects (parent / child)
 Instant UI updates with no page reload
 
-Tech stack
+## Tech stack
 Layer	Tech
 Frontend	React, Vite, Tailwind CSS
 Backend	Java, Spring Boot, REST API (private repo)
 Hosting	Render (static site + web service)
 
-Run the frontend locally
+**Run the frontend locally**
 bash
 git clone https://github.com/buhletech/<your-repo-name>
 cd <your-repo-name>
