@@ -9,6 +9,7 @@ A Todoist-inspired project manager. Create, edit, nest and delete projects with 
 The backend runs on Render's free tier, so the first load after inactivity can take 30-60 seconds while it wakes up.
 
 Screenshots
+<img width="1899" height="949" alt="Screenshot 2026-12-12 225937" src="https://github.com/user-attachments/assets/794ed032-f216-4c96-9b6d-d9b75c56c578" />
 
 
 ## Features
