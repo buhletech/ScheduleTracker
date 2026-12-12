@@ -2,7 +2,7 @@
 
 A Todoist-inspired project manager. Create, edit, nest and delete projects with custom colours and List / Board / Calendar layouts.
 
-Status: In Progress
+**Status:** In Progress
 
 Live demo: Temporarily unavailable
 
