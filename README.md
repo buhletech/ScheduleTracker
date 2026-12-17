@@ -16,9 +16,9 @@ Screenshots
 <img width="1894" height="946" alt="Screenshot 2026-12-12 230116" src="https://github.com/user-attachments/assets/2c8b7fa0-82f8-4b76-b0cd-d0a624512b3c" />
 
 ## Features
-Add, edit and delete projects
-20 colour options and 3 layout choices
-Nested projects (parent / child)
+Add, edit and delete projects,
+20 colour options and 3 layout choices,
+Nested projects and 
 Instant UI updates with no page reload
 
 ## Tech stack
