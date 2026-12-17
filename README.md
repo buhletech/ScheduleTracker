@@ -25,7 +25,7 @@ Instant UI updates with no page reload
 Layer	Tech
 Frontend	React, Vite, Tailwind CSS
 Backend	Java, Spring Boot, REST API (private repo)
-Hosting	Render (static site + web service)
+Hosting	Render
 
 **Run the frontend locally**
 bash
