@@ -17,9 +17,8 @@ Screenshots
 
 ## Features
 Add, edit and delete projects,
-20 colour options and 3 layout choices,
-Nested projects and 
-Instant UI updates with no page reload
+20 colour options, 3 layout choices,
+Nested projects
 
 ## Tech stack
 Layer	Tech
