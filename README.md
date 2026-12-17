@@ -23,7 +23,7 @@ Nested projects
 ## Tech stack
 Layer	Tech
 Frontend	React, Vite, Tailwind CSS
-Backend	Java, Spring Boot, REST API (private repo)
+Backend	Java, Spring Boot, REST API (private repo) and
 Hosting	Render
 
 **Run the frontend locally**
